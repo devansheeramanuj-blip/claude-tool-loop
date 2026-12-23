@@ -1,0 +1,26 @@
+{
+  "name": "claude-tool-loop",
+  "version": "1.0.0",
+  "description": "Claude tool use loop lab",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "demo": "cross-env RUN_DEMO=true tsx src/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "cross-env": "^7.0.3",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
